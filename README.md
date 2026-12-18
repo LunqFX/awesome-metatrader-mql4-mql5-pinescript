@@ -39,6 +39,7 @@ A curated, vendor-neutral engineering directory of open-source repositories, off
 
 ## Prop Firm Risk, Position Sizing & Drawdown Tools
 
+- [LunqFX / xauusd-gold-trading-toolkit-mt4-mt5](https://github.com/LunqFX/xauusd-gold-trading-toolkit-mt4-mt5) — MIT-licensed MT4/MT5 XAUUSD ATR & Risk HUD, Node.js CLI, and [live browser Gold lot size, pip value (2-digit/3-digit), and 24h GMT session volatility calculator](https://lunqfx.github.io/xauusd-gold-trading-toolkit-mt4-mt5/).
 - [LunqFX / ftmo-prop-firm-risk-calculator-mt4-mt5](https://github.com/LunqFX/ftmo-prop-firm-risk-calculator-mt4-mt5) — MIT-licensed read-only MT4/MT5 drawdown & lot HUD plus a [live browser FTMO / XAUUSD lot calculator & 1,000-run Monte Carlo breach simulator](https://lunqfx.github.io/ftmo-prop-firm-risk-calculator-mt4-mt5/).
 - [EarnForex / PositionSizer](https://github.com/EarnForex/PositionSizer) — Widely used open-source MT4/MT5 position sizing panel supporting visual entry/SL lines and risk percentage execution.
 - [Prop Firm Risk Math & EA Rules Guides](https://lunqfx.com/blog/pass-prop-firm-challenge-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-metatrader) — Practical guides on static vs trailing drawdown, daily loss buffers, and fixed-SL rules.
