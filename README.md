@@ -73,6 +73,7 @@ A curated, vendor-neutral engineering directory of open-source repositories, off
 
 - [LunqFX / tradingview-pinescript-non-repainting-suite](https://github.com/LunqFX/tradingview-pinescript-non-repainting-suite) — Indexed directory of `26+` public TradingView indicators by LunqFX (`3.3K+` followers, `50+` public scripts covering ICT/SMC, Order Flow CVD, Volume Profile, and Risk Management) plus 4 MIT Pine Script v6 starter templates.
 - [LunqFX on TradingView](https://www.tradingview.com/u/LunqFX/) — Direct profile featuring `50+` free public Pine Script indicators.
+- [xozxro / pine-strategies-backtested](https://github.com/xozxro/pine-strategies-backtested) â€” Ten Pine Script v6 strategies with measured 10-year SPY results (costs on, buy-and-hold shown beside them) plus five open-source Pine v6 indicators that keep score of their own signals. MIT strategies; indicators carry the MPL-2.0 header.
 
 ---
 
